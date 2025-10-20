@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Noto Sans Ethiopic';
+  src: url('/fonts/NotoSansEthiopic-VariableFont_wdth,wght.ttf') format('truetype');
+  font-display: swap;
+}
+
+:root {
+  --bg: #0b1f1c;
+}
+
+html, body {
+  height: 100%;
+  background: var(--bg);
+}
+
+body {
+  /* Font applied via body class in layout to avoid @apply unknown utility */
+}
+
+.container {
+  @apply mx-auto max-w-7xl px-4;
+}
